@@ -199,7 +199,6 @@ flowchart LR
 
 </div>
 
-> Create an `images` folder in the repository and save your screenshots with these names.
 
 <div align="center">
 
