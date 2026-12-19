@@ -27,24 +27,35 @@
 
 </div>
 
-| # | Section | # | Section |
-|:-:|:--|:-:|:--|
-| 1 | [Project at a Glance](#-project-at-a-glance) | 12 | [Page 3: Loan Portfolio](#-page-3-loan-portfolio) |
-| 2 | [About the Project](#-about-the-project) | 13 | [Page 4: Branch Performance](#-page-4-branch-performance) |
-| 3 | [Problem Statement](#-problem-statement) | 14 | [Slicers and Interactions](#-slicers-and-interactions) |
-| 4 | [Business Objectives](#-business-objectives) | 15 | [Sample DAX Measures](#-sample-dax-measures) |
-| 5 | [Dashboard Pages](#-dashboard-pages) | 16 | [Data Dictionary](#-data-dictionary) |
-| 6 | [Screenshots](#-screenshots) | 17 | [Design and Theme](#-design-and-theme) |
-| 7 | [Key KPIs](#-key-kpis) | 18 | [Key Insights](#-key-insights) |
-| 8 | [Data Model](#-data-model) | 19 | [Data Notes](#-data-notes) |
-| 9 | [Project Workflow](#-project-workflow) | 20 | [Skills Demonstrated](#-skills-demonstrated) |
-| 10 | [Page 1: Home Page](#-page-1-home-page) | 21 | [Folder Structure](#-folder-structure) |
-| 11 | [Page 2: Deposit vs Target](#-page-2-deposit-vs-target) | 22 | [How to Use](#-how-to-use) |
-| | | 23 | [FAQ](#-faq) |
-| | | 24 | [Future Enhancements](#-future-enhancements) |
-| | | 25 | [Author](#-author) |
+1. [Project at a Glance](#project-at-a-glance)
+2. [About the Project](#about-the-project)
+3. [Problem Statement](#problem-statement)
+4. [Business Objectives](#business-objectives)
+5. [Dashboard Pages](#dashboard-pages)
+6. [Screenshots](#screenshots)
+7. [Key KPIs](#key-kpis)
+8. [Data Model](#data-model)
+9. [Project Workflow](#project-workflow)
+10. [Page 1: Home Page](#page-1-home-page)
+11. [Page 2: Deposit vs Target](#page-2-deposit-vs-target)
+12. [Page 3: Loan Portfolio](#page-3-loan-portfolio)
+13. [Page 4: Branch Performance](#page-4-branch-performance)
+14. [Slicers and Interactions](#slicers-and-interactions)
+15. [Sample DAX Measures](#sample-dax-measures)
+16. [Data Dictionary](#data-dictionary)
+17. [Design and Theme](#design-and-theme)
+18. [Key Insights](#key-insights)
+19. [Data Notes](#data-notes)
+20. [Skills Demonstrated](#skills-demonstrated)
+21. [Folder Structure](#folder-structure)
+22. [How to Use](#how-to-use)
+23. [FAQ](#faq)
+24. [Future Enhancements](#future-enhancements)
+25. [Author](#author)
 
 ---
+
+<a id="project-at-a-glance"></a>
 
 <div align="center">
 
@@ -68,6 +79,8 @@
 | 🎨 **Theme** | Blue banking theme |
 
 ---
+
+<a id="about-the-project"></a>
 
 <div align="center">
 
@@ -100,6 +113,8 @@ The report has **4 pages** connected by navigation buttons. Every page has slice
 
 ---
 
+<a id="problem-statement"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Problem%20Statement&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -120,6 +135,8 @@ This dashboard answers all of these in a few clicks.
 
 ---
 
+<a id="business-objectives"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Business%20Objectives&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -138,6 +155,8 @@ This dashboard answers all of these in a few clicks.
 | 6 | **Customer activity** | How do transactions vary by time and type? | Branch Performance |
 
 ---
+
+<a id="dashboard-pages"></a>
 
 <div align="center">
 
@@ -170,6 +189,8 @@ flowchart LR
 
 ---
 
+<a id="screenshots"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Screenshots&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -183,20 +204,26 @@ flowchart LR
 <div align="center">
 
 ### 🏠 Home Page
-<img src="images/home_page.png" width="90%" />
+
+<img width="511" height="291" alt="image" src="https://github.com/user-attachments/assets/9f38b728-b32c-4dad-b051-4d705975d495" />
 
 ### 💰 Deposit vs Target
-<img src="images/deposit_vs_target.png" width="90%" />
+
+<img width="509" height="288" alt="image" src="https://github.com/user-attachments/assets/68e5fc41-4d99-49d2-a6fc-ce603f409512" />
 
 ### 🏦 Loan Portfolio
-<img src="images/loan_portfolio.png" width="90%" />
+
+<img width="510" height="287" alt="image" src="https://github.com/user-attachments/assets/af5bacef-8c2e-4dde-afa4-4e77d5453516" />
 
 ### 📍 Branch Performance
-<img src="images/branch_performance.png" width="90%" />
+
+<img width="507" height="285" alt="image" src="https://github.com/user-attachments/assets/b7206ad9-c2f7-485b-b8b2-5c515ba7e326" />
 
 </div>
 
 ---
+
+<a id="key-kpis"></a>
 
 <div align="center">
 
@@ -234,6 +261,8 @@ flowchart LR
 | Best Performance Branch | **HDFC Branch 5** | Top branch on the scorecard |
 
 ---
+
+<a id="data-model"></a>
 
 <div align="center">
 
@@ -292,6 +321,8 @@ flowchart TB
 
 ---
 
+<a id="project-workflow"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Project%20Workflow&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -328,6 +359,8 @@ flowchart LR
 
 ---
 
+<a id="page-1-home-page"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Page%201%20Home%20Page&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -352,6 +385,8 @@ The landing page gives a clean welcome and routes the user to the right report.
 | 🌆 **Footer** | Tagline *Together for a Better Tomorrow* |
 
 ---
+
+<a id="page-2-deposit-vs-target"></a>
 
 <div align="center">
 
@@ -378,6 +413,8 @@ The landing page gives a clean welcome and routes the user to the right report.
 **Slicers:** Financial Year, Quarter, Region, Zone, BranchName, ProductName
 
 ---
+
+<a id="page-3-loan-portfolio"></a>
 
 <div align="center">
 
@@ -406,6 +443,8 @@ The landing page gives a clean welcome and routes the user to the right report.
 
 ---
 
+<a id="page-4-branch-performance"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Page%204%20Branch%20Performance&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -433,6 +472,8 @@ The landing page gives a clean welcome and routes the user to the right report.
 
 ---
 
+<a id="slicers-and-interactions"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Slicers%20and%20Interactions&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -451,6 +492,8 @@ The landing page gives a clean welcome and routes the user to the right report.
 | ↕️ **Sorting** | Tables can be sorted by clicking the column header |
 
 ---
+
+<a id="sample-dax-measures"></a>
 
 <div align="center">
 
@@ -527,6 +570,8 @@ RANKX (
 
 ---
 
+<a id="data-dictionary"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Data%20Dictionary&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -559,6 +604,8 @@ RANKX (
 
 ---
 
+<a id="design-and-theme"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Design%20and%20Theme&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -586,6 +633,8 @@ RANKX (
 
 ---
 
+<a id="key-insights"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Key%20Insights&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -604,6 +653,8 @@ RANKX (
 
 ---
 
+<a id="data-notes"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Data%20Notes&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -618,6 +669,8 @@ RANKX (
 - The **NPA %** card shows `98.98%`. In a real bank this value would be very low, so it is a good idea to re-check the NPA measure and the data behind it.
 
 ---
+
+<a id="skills-demonstrated"></a>
 
 <div align="center">
 
@@ -638,6 +691,8 @@ RANKX (
 ![Banking Analytics](https://img.shields.io/badge/Banking%20Analytics-0B3C8A?style=for-the-badge)
 
 ---
+
+<a id="folder-structure"></a>
 
 <div align="center">
 
@@ -663,6 +718,8 @@ RANKX (
 ```
 
 ---
+
+<a id="how-to-use"></a>
 
 <div align="center">
 
@@ -690,6 +747,8 @@ RANKX (
 6. Right-click a matrix row and use **Drill down** to go deeper.
 
 ---
+
+<a id="faq"></a>
 
 <div align="center">
 
@@ -731,6 +790,8 @@ Yes. Replace the data tables, keep the same column names and refresh the report.
 
 ---
 
+<a id="future-enhancements"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Future%20Enhancements&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -750,6 +811,8 @@ Yes. Replace the data tables, keep the same column names and refresh the report.
 
 ---
 
+<a id="author"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C8A,100:1E88E5&height=110&section=header&text=Author&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
@@ -758,7 +821,7 @@ Yes. Replace the data tables, keep the same column names and refresh the report.
 
 <br/>
 
-**Your Name**
+**Bhavika Thadani**
 
 *Data Analyst | Power BI | DAX | SQL*
 
