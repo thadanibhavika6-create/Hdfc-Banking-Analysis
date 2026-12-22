@@ -78,6 +78,7 @@
 | 🗓️ **Report date shown** | 14-Dec-2026 |
 | 🎨 **Theme** | Blue banking theme |
 
+
 ---
 
 <a id="about-the-project"></a>
@@ -89,6 +90,10 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=600&color=1E88E5&center=true&vCenter=true&width=700&lines=Turning+banking+data+into+clear+decisions" />
 
 </div>
+
+## Video Link
+
+[Watch_Video](https://drive.google.com/file/d/1PG3YtHvJLbzV7SjVpgkbsieP74lj6UoC/view?usp=sharing)
 
 ### 🏦 Overview
 
